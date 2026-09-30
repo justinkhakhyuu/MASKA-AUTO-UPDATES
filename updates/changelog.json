@@ -83,6 +83,20 @@
                                  "changed":  [
 
                                              ]
+                             },
+                   "1.0.8":  {
+                                 "added":  [
+                                               "NEW SYTEM"
+                                           ],
+                                 "removed":  [
+                                                 "risk functions"
+                                             ],
+                                 "fixed":  [
+                                               "injection"
+                                           ],
+                                 "changed":  [
+                                                 "name"
+                                             ]
                              }
                }
 }
